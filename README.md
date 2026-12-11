@@ -37,9 +37,9 @@ No account. No cloud. No ads. No analytics. Everything stays on your device.
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/01-home.png" width="220" alt="Home screen" /><br/><sub>Home</sub></td>
-    <td align="center"><img src="docs/screenshots/02-all-messages.png" width="220" alt="All messages" /><br/><sub>All messages</sub></td>
-    <td align="center"><img src="docs/screenshots/03-detail.png" width="220" alt="Reminder detail" /><br/><sub>Reminder detail</sub></td>
-    <td align="center"><img src="docs/screenshots/04-new-message.png" width="220" alt="New message" /><br/><sub>New message</sub></td>
+    <td align="center"><img src="docs/screenshots/02-compose.png" width="220" alt="Compose a reminder" /><br/><sub>Compose a reminder</sub></td>
+    <td align="center"><img src="docs/screenshots/03-pick-time.png" width="220" alt="Pick a date and time" /><br/><sub>Pick a time</sub></td>
+    <td align="center"><img src="docs/screenshots/04-notification.png" width="220" alt="Voice notification" /><br/><sub>Voice notification</sub></td>
   </tr>
 </table>
 
