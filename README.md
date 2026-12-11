@@ -34,12 +34,15 @@ No account. No cloud. No ads. No analytics. Everything stays on your device.
 
 ## Screenshots
 
+Screenshots from the [Google Play listing](https://play.google.com/store/apps/details?id=com.sayitlater).
+
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/01-home.png" width="220" alt="Home screen" /><br/><sub>Home</sub></td>
-    <td align="center"><img src="docs/screenshots/02-compose.png" width="220" alt="Compose a reminder" /><br/><sub>Compose a reminder</sub></td>
-    <td align="center"><img src="docs/screenshots/03-pick-time.png" width="220" alt="Pick a date and time" /><br/><sub>Pick a time</sub></td>
-    <td align="center"><img src="docs/screenshots/04-notification.png" width="220" alt="Voice notification" /><br/><sub>Voice notification</sub></td>
+    <td align="center"><img src="docs/screenshots/play-01-home.png" width="160" alt="Home screen" /><br/><sub>Home</sub></td>
+    <td align="center"><img src="docs/screenshots/play-02-pick-time.png" width="160" alt="Pick a date and time" /><br/><sub>Pick a time</sub></td>
+    <td align="center"><img src="docs/screenshots/play-03-compose.png" width="160" alt="Compose a voice reminder" /><br/><sub>Compose</sub></td>
+    <td align="center"><img src="docs/screenshots/play-04-notification.png" width="160" alt="Voice reminder notification" /><br/><sub>Notification</sub></td>
+    <td align="center"><img src="docs/screenshots/play-05-features.png" width="160" alt="Private, offline and lightweight" /><br/><sub>Private &amp; offline</sub></td>
   </tr>
 </table>
 
